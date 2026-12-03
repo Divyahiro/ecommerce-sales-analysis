@@ -35,4 +35,4 @@ ecommerce-sales-analysis/
 └── LICENSE             # Project licence
 ```
 ## Author
-DIVYA HIRODIYA
+Divya Hirodiya
