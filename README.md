@@ -1,4 +1,4 @@
-# E-Commerce Sales Analysis (Amazon India)
+# E-Commerce Sales Analysis
 
 Data analysis project to explore Amazon India e-commerce sales trends, product performance, regional demand, and customer purchasing behavior.
 
